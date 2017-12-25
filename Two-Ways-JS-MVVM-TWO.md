@@ -1,4 +1,4 @@
-Orignal JavaScript
+Original JavaScript
 
 function DataBinder(object_id) {
     var pubSub = {
